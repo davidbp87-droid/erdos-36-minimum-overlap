@@ -21,7 +21,7 @@ Prior record / novelty: searches of OEIS, Zenodo/DataCite, arXiv/December
 n=15 and December 2026 work only on the asymptotic constant. Dated search
 result, not a priority proof.
 
-Repository: REPO_URL (commit COMMIT)
+Repository: https://github.com/davidbp87-droid/erdos-36-minimum-overlap (commit 412ad81)
 Verification: definition-level Python verifier, brute force n≤10 against
 published table, exhaustive second route for n=16,17,18, negative controls,
 clean-copy rerun.
