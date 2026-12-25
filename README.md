@@ -1,14 +1,18 @@
-# Erdős Problem #36 — exact minimum-overlap values beyond n=15
+# Erdős Problem #36 — exact minimum-overlap values (correction: not new)
 
 **Status: finite partial result only. Problem #36 (the minimum overlap
 constant) remains open; no complete solution and no prize claim.**
 
 Partition $\{1,\dots,2n\}$ into equal halves $A,B$; $M_k=\#\{(a,b)\in A\times B:
-a-b=k\}$; $M(n)=\min_{A,B}\max_k M_k$. Published values stop at $n=15$
-($1,1,2,2,3,3,3,4,4,5,5,5,6,6,6$). White (2022) proved
+a-b=k\}$; $M(n)=\min_{A,B}\max_k M_k$. **Correction (25 Dec 2026, reviewer):**
+OEIS A393584 already gives $M(n)$ for $n\le33$, since March 2026,
+including the intervals below; the exact values and intervals in this
+package are therefore **not new**. They are an independent
+recomputation (explicit witnesses plus exhaustive search for
+$n=16,17,18$). White (2022) proved
 $M(n)>0.379005\,n$ for all $n$.
 
-## Result (exact, reproducible)
+## Result (exact, reproducible; not new — see correction above)
 
 Explicit witnesses (`data/witnesses.csv`, verified from the definition by
 `verify.py`) plus White's bound give **exact values**
@@ -33,11 +37,10 @@ December 2026 unrefereed claims of stronger constant lower bounds
 
 ## Novelty check (2026-12-24)
 
-Searches of OEIS, Zenodo/DataCite, arXiv/December 2026 claims and
-erdosproblemaday on 2026-12-24 found the exact-value table only to $n=15$
-and December 2026 work only on the asymptotic constant. No exact
-$M(16),M(17),M(18)$ values were found. This is a dated search result, not a
-priority proof.
+**Withdrawn.** The novelty claim made here on 2026-12-24 was wrong:
+OEIS A393584 has $M(n)$ for $n\le33$ since March 2026, including the
+intervals for the remaining $n\le32$ below. Nothing in this package
+extends that table; its value is only as an independent verification.
 
 ## Reproduce
 
